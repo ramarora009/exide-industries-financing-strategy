@@ -10,7 +10,11 @@ A co-authored academic study of Exide Industries Limited’s sources of finance,
 
 ## Report
 
-[Open the original report](https://ramarora09.com/documents/Exide_Industries_Corporate_Finance.pdf).
+[Open the report in this repository](documents/Exide_Industries_Corporate_Finance.pdf) · [Portfolio copy](https://ramarora09.com/documents/Exide_Industries_Corporate_Finance.pdf).
+
+## Project preview
+
+![Financial analysis page from the Exide Industries report, with sales and operating profit trends](assets/research/exide-analysis.png)
 
 ## Portfolio and attribution
 
